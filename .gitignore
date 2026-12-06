@@ -1,0 +1,32 @@
+# Dados originais e imagens geradas
+/raw/*
+!/raw/.gitkeep
+/dataset/*
+!/dataset/.gitkeep
+!/dataset/metadata.csv
+!/dataset/statistics.json
+/dataset_test*/
+/.dataset-*/
+*.zip
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Editores e sistema operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Configurações locais
+.env
+.env.*
+!.env.example

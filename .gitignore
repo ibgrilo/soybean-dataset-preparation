@@ -7,6 +7,8 @@
 !/dataset/statistics.json
 /dataset_test*/
 /.dataset-*/
+/dataset_controlled
+/background_analysis
 *.zip
 
 # Python
